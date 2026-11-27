@@ -1,4 +1,3 @@
-cat > README.md <<'EOF'
 # Pantry Search
 
 Pantry Search is a React app for finding recipes. You can search by name, filter by category, open a recipe to see its ingredients and method, and save the ones you want to cook later. Each recipe links to its cuisine, and a cuisine page shows facts about the country it comes from.
